@@ -1,0 +1,432 @@
+/* Premium Corporate Theme Settings */
+:root {
+    --bg-dark: #070e14;
+    --navy-deep: #0c1926;
+    --card-dark: #122233;
+    --text-white: #ffffff;
+    --text-gray: #a0aec0;
+    --gold-accent: #d4af37;
+    --gold-hover: #f3e5ab;
+    --border-color: #1b324d;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-white);
+}
+
+.inner-container {
+    width: 100%;
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+.flex-space-between {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+/* Top Information Ribbon */
+.top-contact-strip {
+    background-color: #04080c;
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 0;
+    font-size: 13px;
+    color: var(--text-gray);
+}
+
+/* Executive Header */
+.main-header {
+    background-color: rgba(7, 14, 20, 0.96);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+    padding: 18px 0;
+}
+
+.corporate-brand {
+    font-size: 21px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.brand-primary {
+    color: var(--gold-accent);
+}
+
+.brand-subtext {
+    font-size: 11px;
+    font-weight: 500;
+    color: var(--text-gray);
+    border-left: 1px solid var(--border-color);
+    padding-left: 10px;
+    margin-left: 6px;
+}
+
+.nav-links a {
+    color: var(--text-white);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    margin-left: 24px;
+    transition: color 0.25s ease;
+}
+
+.nav-links a:hover {
+    color: var(--gold-accent);
+}
+
+.nav-links .nav-button {
+    border: 1px solid var(--gold-accent);
+    color: var(--gold-accent);
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+.nav-links .nav-button:hover {
+    background-color: var(--gold-accent);
+    color: var(--bg-dark);
+}
+
+/* Clean Hero Banner Layout */
+.hero-section {
+    padding: 120px 0 100px 0;
+    border-bottom: 1px solid var(--border-color);
+    background-image: radial-gradient(circle at 80% 20%, #11253b 0%, #070e14 65%);
+}
+
+.status-badge {
+    background-color: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    color: var(--gold-accent);
+    padding: 6px 14px;
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 4px;
+    display: inline-block;
+}
+
+.hero-title {
+    font-size: 48px;
+    line-height: 1.15;
+    font-weight: 700;
+    margin: 24px 0;
+}
+
+.accent-gold {
+    color: var(--gold-accent);
+}
+
+.hero-description {
+    font-size: 16px;
+    color: var(--text-gray);
+    max-width: 680px;
+    line-height: 1.65;
+    margin-bottom: 40px;
+}
+
+.action-row a {
+    text-decoration: none;
+    padding: 14px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    display: inline-block;
+    margin-right: 16px;
+    transition: all 0.25s ease;
+}
+
+.btn-solid {
+    background-color: var(--gold-accent);
+    color: var(--bg-dark);
+}
+
+.btn-solid:hover {
+    background-color: var(--gold-hover);
+}
+
+.btn-outline {
+    border: 1px solid var(--border-color);
+    color: var(--text-white);
+}
+
+.btn-outline:hover {
+    border-color: var(--gold-accent);
+    color: var(--gold-accent);
+}
+
+/* Sections Layout Blueprint */
+.profile-section, .subsidiaries-section, .vetting-section, .contact-section {
+    padding: 90px 0;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.subsidiaries-section {
+    background-color: var(--navy-deep);
+}
+
+.grid-two-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.section-tag-gold {
+    color: var(--gold-accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.section-heading {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.divider-line {
+    width: 50px;
+    height: 3px;
+    background-color: var(--gold-accent);
+    margin: 16px 0 30px 0;
+}
+
+.body-text {
+    font-size: 15px;
+    color: var(--text-gray);
+    line-height: 1.7;
+}
+
+.statement-block h4 {
+    color: var(--text-white);
+    font-size: 16px;
+    margin-bottom: 6px;
+    border-left: 2px solid var(--gold-accent);
+    padding-left: 10px;
+}
+
+/* Executive Profile Picture Styling and Sizing */
+.ceo-profile-photo {
+    width: 140px !important;
+    height: 140px !important;
+    border-radius: 8px !important; /* Makes it a clean round-corner corporate profile box */
+    object-fit: cover !important; /* Prevents your face from stretching or squeezing */
+    border: 2px solid var(--gold-accent) !important;
+    margin-bottom: 20px !important;
+    display: block !important;
+}
+
+
+.quote-graphic {
+    font-size: 54px;
+    font-family: serif;
+    color: var(--gold-accent);
+    line-height: 1;
+    margin-bottom: -10px;
+}
+
+.executive-quote {
+    font-size: 15px;
+    font-style: italic;
+    color: #e2e8f0;
+    line-height: 1.65;
+    margin-bottom: 30px;
+}
+
+.exec-name {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.exec-title {
+    font-size: 12px;
+    color: var(--gold-accent);
+    margin-top: 4px;
+}
+
+/* 8-Subsidiaries Responsive Matrix Grid */
+.subsidiary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 45px;
+}
+
+.sub-card {
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    padding: 30px;
+    border-radius: 4px;
+    transition: all 0.25s ease;
+}
+
+.sub-card:hover {
+    border-color: var(--gold-accent);
+    transform: translateY(-4px);
+}
+
+.sub-icon-box {
+    font-size: 24px;
+    background-color: rgba(212, 175, 55, 0.08);
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border: 1px solid rgba(212, 175, 55, 0.2);
+}
+
+.sub-card h3 {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: var(--text-white);
+}
+
+.sub-card p {
+    font-size: 14px;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+/* Compliance Infrastructure Styles */
+.vetting-section {
+    background-color: #050a0f;
+}
+
+.vetting-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    max-width: 840px;
+    margin: 40px auto 0 auto;
+}
+
+.vetting-card {
+    background-color: var(--card-dark);
+    border: 1px solid var(--border-color);
+    padding: 35px;
+    border-radius: 4px;
+    text-align: center;
+}
+
+.card-icon {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.vetting-card h3 {
+    font-size: 14px;
+    color: var(--text-gray);
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.vetting-number {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--gold-accent);
+    margin-bottom: 15px;
+}
+
+.verification-tag {
+    font-size: 11px;
+    background-color: rgba(46, 196, 182, 0.1);
+    color: #2ec4b6;
+    padding: 5px 12px;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Core Intake Form Interface */
+.form-card {
+    background-color: var(--card-dark);
+    border: 1px solid var(--border-color);
+    padding: 35px;
+    border-radius: 4px;
+}
+
+.form-card h3 {
+    font-size: 18px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 12px;
+}
+
+.field-group {
+    margin-bottom: 20px;
+}
+
+.field-group label {
+    display: block;
+    font-size: 12px;
+    color: var(--text-gray);
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.field-group input, .field-group textarea {
+    width: 100%;
+    background-color: var(--bg-dark);
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 12px;
+    color: var(--text-white);
+    font-size: 14px;
+}
+
+.field-group input:focus, .field-group textarea:focus {
+    outline: none;
+    border-color: var(--gold-accent);
+}
+
+.submit-action-btn {
+    width: 100%;
+    background-color: var(--gold-accent);
+    color: var(--bg-dark);
+    border: none;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 700;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Utility Elements */
+.centered-text { text-align: center; }
+.centered-divider { margin-left: auto; margin-right: auto; }
+.max-width-p { max-width: 620px; margin-left: auto; margin-right: auto; }
+.main-footer { background-color: #04080c; padding: 30px 0; font-size: 13px; color: var(--text-gray); border-top: 1px solid var(--border-color); }
+
+/* Mobile Adaptability Control */
+@media (max-width: 768px) {
+    .grid-two-columns, .subsidiary-grid, .vetting-grid, .flex-space-between {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    .centered-text { text-align: left; }
+    .centered-divider { margin-left: 0; }
+    .nav-links { margin-top: 20px; }
+    .nav-links a { margin-left: 0; margin-right: 18px; display: inline-block; margin-bottom: 10px; }
+    .hero-title { font-size: 34px; }
+}
+
